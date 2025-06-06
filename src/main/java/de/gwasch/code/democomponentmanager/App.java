@@ -6,7 +6,7 @@ import de.gwasch.code.escframework.states.utils.MaskPool;
 public class App {
     public static void main( String[] args ) {
     	
-    	MaskPool.getInstance().addMaskSet(LifecycleState.class, LifecycleState.Active);
+    	MaskPool.getInstance().addMaskPair(LifecycleState.class, LifecycleState.Active);
     	
         ComponentManager cmA = new ComponentManager("a");
         ComponentManager cmB = new ComponentManager("b");
