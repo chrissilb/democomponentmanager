@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?> 
+
+<node name="myNode2" port="99">
+	<components>
+		<component name="C" source="de.gwasch.code.democomponentmanager.application.C">
+		</component>
+	</components>
+</node>

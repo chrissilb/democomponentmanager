@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?> 
+
+<node name="myNode" path="de.gwasch.code.democomponentmanager.application">
+	<registries>
+		<registry name="myNode2" host="localhost" port="99"></registry>
+	</registries>
+	<components>
+		<component name="A" autostart="true">
+			<params>
+				<param name="param1" value="hello"></param>
+				<param name="param2" value="world"></param>
+				<param name="param2" value="123"></param>
+				<param name="param2" value="123.4"></param>
+			</params>
+			<dependencies>
+				<dependency ref="B" startType="Active" stopType="Active"></dependency>
+				<dependency ref="myNode2.C"></dependency>
+			</dependencies>
+		</component>
+		<component name="B" source="Bv2">
+		</component>
+	</components>
+</node>
